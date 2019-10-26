@@ -7,7 +7,7 @@ Joshua Guzmán Quesada - Desarrollador - [joshual777](https://github.com/joshual
 
 Yenson Umaña Solano  - Desarrollador - [yenus210](https://github.com/yenus210)
 
-Ashley Vasquez - Desarrolladora - [ashleyvasquez](https://github.com/ashleyvasquez)
+Ashley Vasquez Concepción- Desarrolladora - [ashleyvasquez](https://github.com/ashleyvasquez)
 
 **Responsable Técnico:**
 

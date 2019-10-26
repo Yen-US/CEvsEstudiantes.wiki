@@ -1,18 +1,11 @@
 # Historias de usuaio
-**1.** Yo como usuario quiero ver una cuadrícula de al menos 10 x 10.
 
-**2.** Yo como usuario quiero colocar cursos en lugares predeterminados de la zona de validación, los cuales deben estar libres.
+![ce_his](https://user-images.githubusercontent.com/18080793/67626599-9d10dc00-f80a-11e9-8b2d-1b5017635f0c.gif)
 
-**3.** Yo como usuario quiero ver oleadas de estudiantes que intenten aprobar con al menos la mínima cantidad de créditos calculados por oleada, además que evolucionen según oleadas. 
 
-**4.** Yo como usuario quiero poder aumentar el nivel de los cursos con un costo de créditos.
+# MAPAS DE HISTORIAS DE USUARIO
 
-**5.** Yo como usuario quiero poder recolectar créditos en la cuadrícula.
+En este diagrama de historias de usuario se puede observar el plan de iteraciones del proyecto, a su vez se puede ver asignada la distribución de historias de usuario por criticidad , de manera que el proyecto se fuera desarrollando de manera incremental . En este mismo diagrama se aprecia la asignación de tareas las semanas, mediante post-it del color correspondiente, así como un número que indica el peso que tendría dicha iteración.
 
-**6.** Yo como usuario quiero que mis cursos evalúen a los estudiantes según su rango.
 
-**7.** Yo como usuario quiero poder destruir un curso y recibir un 50% de su valor en créditos.
-
-**8.** Yo como usuario quiero escoger entre los dos modos de juego, Aprobación individual y colectiva.
-
-**9.** Yo como usuario quiero poder ver estadísticas del juego e información sobre las torres y los estudiantes.
+![User_Story CEvs](https://user-images.githubusercontent.com/18080793/67626600-9da97280-f80a-11e9-85ad-efa672830404.gif)

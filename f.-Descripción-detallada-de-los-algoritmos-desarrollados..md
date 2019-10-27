@@ -59,3 +59,15 @@ Para realizar la manipulación de los genes se sobrecargó creo un switch que pe
 
 
 Para mas mas detalles observar el directiorio [Genético](https://github.com/yenus210/CEvsEstudiantes/tree/master/genetico)
+
+## Disparos
+
+Este algoritmo se implementa para la detección de los estudiantes cuando se encuentren cerca de una torre, esto lo que permita es hacer una censado tipo radar, lo que permite apuntar a los estudiantes sin importar la dirección de estos, ya que de esta manera se asegura que en el juego pueda tener estudiantes reprobados. 
+
+
+![quest1](https://user-images.githubusercontent.com/18080793/67628584-6d270000-f82d-11e9-8b79-3da00c7ddd91.png)
+
+
+## Grid
+
+Este algoritmo lo que permite es colocar las torres dentro de la matriz creada, lo cual permita que puedan atacar a los estudiantes para luego obtener los puntos de jugabilidad y así seguir colocando mas torres(cursos) dentro del curso

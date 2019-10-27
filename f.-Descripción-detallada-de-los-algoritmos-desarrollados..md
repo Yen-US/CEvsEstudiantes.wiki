@@ -8,6 +8,13 @@ Este algoritmo se encarga de encontrar una solución (camino) al problema, no se
 
 **Implementación**
 
+El Solver es un método recursivo cuyo caso base es que la posición x,y sea igual a la posición final del laberinto, Si este no se cumple, se valida entonces que la posición x,y no sea un obstáculo mediante el método is_safe(maze,x,y) que revisa:
+
+1. Que la posición se encuentre dentro de las dimensiones del tablero.
+2. Que el valor que guarda esa posición sea igual a cero (Espacio permitido). 
+
+Si la posición es permitida, la agrega a la lista de posiciones de la ruta y procede a analizar los espacios contiguos para ver si son una opción ( Recursividad de la función Solver). Si alguna es una opción se continúa con el proceso hasta que llegue a la meta o encuentre que esa ruta no permite solucionar el laberinto. De ser lo último, se realiza Backtracking eliminando la última posición agregada a la lista e intentando con la siguiente celda. El proceso se repite hasta que encuentre una ruta o hasta que indique que no hay una solución al laberinto.
+
 ![backtracking](https://user-images.githubusercontent.com/18080793/67628049-fe45a900-f824-11e9-94dd-5526713cbbfb.gif)
 
 ## Pathfinding - A*

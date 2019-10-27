@@ -1,1 +1,27 @@
 # Descripción detallada de los algoritmos desarrollados
+
+## Backtracking
+
+Este algoritmo se encarga de encontrar una solución (camino) al problema, no se enfoca en la mejor solución sino solo en conseguir una. ¿Cómo lo hace? El algoritmo comienza con un estado, si este es válido intentará avanzar hasta que complete la solución o tenga un fallo. De ocurrir una falla el algoritmo hace Backtracking (Se devuelve) al estado anterior e intenta con la siguiente opción. El Algoritmo comienza con el método Search que se encarga de indicar sobre cuál tablero se realizará la búsqueda y cuál será la posición de inicio, para llamar al método Solver
+
+![N_queens_problem](https://user-images.githubusercontent.com/18080793/67628046-f554d780-f824-11e9-9689-3bef6ebe4ba1.gif)
+
+**Implementación**
+
+![backtracking](https://user-images.githubusercontent.com/18080793/67628049-fe45a900-f824-11e9-94dd-5526713cbbfb.gif)
+
+## Pathfinding - A*
+
+Este algoritmo Pathfinding busca encontrar una de las rutas más cortas entre dos puntos, está basado en Dijkstra y es utilizado para la resolución de laberintos. Se caracteriza por ser preciso y rápido. A* se implementa sobre una matriz de celdas.El algoritmo inicia tomando la primer celda y añadiéndola a la lista abierta. Luego entra en un loop que permanecerá activo mientras la lista abierta posea elementos, en otras palabras, acabará cuándo esté vacía . Se procede a sacar la celda con menor valor de F de la lista abierta y se añade a la lista cerrada, ahora evalúa todas las posibilidades que provee una celda.
+
+![aimagestar](https://user-images.githubusercontent.com/18080793/67628047-f8e85e80-f824-11e9-8e75-96a3b14e730b.gif)
+
+      
+**Implementación**
+ 
+Primero se revisa si la celda actual es el destino (la salida) si no lo es, para cada celda adyacente a la celda actual se verifica si es una posición válida (Es decir que no sea un obstáculo) y calcula su G (Su valor es acumulativo), su H con la fórmula Mahattan H = abs(xf - xa) + abs(yf - ya) y el valor F = G + H. Seguido se analiza si debe cambiar de padre, esto se realiza solo si existe alguno que le haga tener un valor de G más pequeño, luego se insertan en la lista abierta. Este proceso se repetirá, sacando siempre de la lista la celda con el menor valor de F. Cuando la lista abierta quedé vacía, el algoritmo ha terminado y se procede a trazar el camino. El método trace_path se encarga de esto, toma la matriz de celdas, comenzando por el final y va añadiendo la celda a una lista con comportamiento de Stack y el siguiente en insertar será su padre. De esta forma se consigue la ruta para llegar de una celda al salida del tablero. Al final se toman los datos contenidos en el "Stack" para generar un string con las posiciones de la ruta que se debe seguir.
+
+![asatr](https://user-images.githubusercontent.com/18080793/67628048-fbe34f00-f824-11e9-81fb-ab2777ddeb64.gif)
+
+
+

@@ -38,7 +38,7 @@ Primero se revisa si la celda actual es el destino (la salida) si no lo es, para
 
 Para mas detalles observar el directorio [A*](https://github.com/yenus210/CEvsEstudiantes/blob/master/path/A_star.cpp)
 
-##Genético
+## Genético
 
 El algoritmo genético que se implemento sigue los siguientes pasos:
 

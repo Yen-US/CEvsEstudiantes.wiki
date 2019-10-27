@@ -9,3 +9,5 @@ En este diagrama de historias de usuario se puede observar el plan de iteracione
 
 
 ![User_Story CEvs](https://user-images.githubusercontent.com/18080793/67626600-9da97280-f80a-11e9-85ad-efa672830404.gif)
+
+User Story en formato JPG [aquí](https://drive.google.com/open?id=1IweIPSbRvsEXZwoogOKGoAXJgFIl_3OL)

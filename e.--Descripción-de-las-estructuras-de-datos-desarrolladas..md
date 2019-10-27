@@ -1,6 +1,6 @@
-## Descripción de las estructuras de datos desarrolladas
+# Descripción de las estructuras de datos desarrolladas
 
-# Lista Enlazada
+## Lista Enlazada
 
  ![LinkedList](https://user-images.githubusercontent.com/18080793/56631967-d9257300-6614-11e9-9af2-f47abb9d1a7c.gif)
 
@@ -12,7 +12,7 @@
 ![lista](https://user-images.githubusercontent.com/18080793/67627826-f3891500-f820-11e9-9417-5e459aa4d44d.gif)
  
 
-# Matriz
+## Matriz
 
 
 ![matrix](https://user-images.githubusercontent.com/18080793/64989774-81212e80-d88b-11e9-8a34-97ff6eed5193.gif)

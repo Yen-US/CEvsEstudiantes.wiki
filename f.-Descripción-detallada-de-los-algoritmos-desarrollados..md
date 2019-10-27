@@ -38,3 +38,17 @@ Primero se revisa si la celda actual es el destino (la salida) si no lo es, para
 
 Para mas detalles observar el directorio [A*](https://github.com/yenus210/CEvsEstudiantes/blob/master/path/A_star.cpp)
 
+##Genético
+
+El algoritmo genético que se implemento sigue los siguientes pasos:
+
+**Generar Poblaciones**: Para representar una población se programó la clase Estudiantes que permite realizar operaciones como crear, obtener los mejores, mutación y cruce. El objeto almacena un array de Estudiantes, pues la población posee un tamaño fijo (10 estudiantes). Como primer paso del algoritmo, se instancia cinco poblaciones de estudiantes respectivamente.
+
+ 
+
+**Cruce:** Para realizar el cruce se desarrolló la función Cruce esta primero toma los mejores dos Estudiantes para cruzarlos entre sí, de manera que se crucen todos sin repetición, mezclando los genes de ambos padres de forma aleatoria.
+Para realizar la manipulación de los genes se sobrecargó creo un switch que permite crear estos cruces. Este retornará un nuevo Estudiante con la mezcla de la información de ambos padres, cada  nuevo estudiante posee distintos atributos como resistencia, velocidad y vida.
+
+
+
+Mutación: El método Mutación se encarga de la mutación, que ocurre con una probabilidad relativamente baja. Sí el individuo será mutado, se escoge aleatoria mente un atributo para mutar y dentro de este, se selecciona un gen random para mutar.

@@ -6,6 +6,8 @@ Este algoritmo se encarga de encontrar una solución (camino) al problema, no se
 
 ![N_queens_problem](https://user-images.githubusercontent.com/18080793/67628046-f554d780-f824-11e9-9689-3bef6ebe4ba1.gif)
 
+
+
 **Implementación**
 
 El Solver es un método recursivo cuyo caso base es que la posición x,y sea igual a la posición final del laberinto, Si este no se cumple, se valida entonces que la posición x,y no sea un obstáculo mediante el método is_safe(maze,x,y) que revisa:
@@ -16,6 +18,10 @@ El Solver es un método recursivo cuyo caso base es que la posición x,y sea igu
 Si la posición es permitida, la agrega a la lista de posiciones de la ruta y procede a analizar los espacios contiguos para ver si son una opción ( Recursividad de la función Solver). Si alguna es una opción se continúa con el proceso hasta que llegue a la meta o encuentre que esa ruta no permite solucionar el laberinto. De ser lo último, se realiza Backtracking eliminando la última posición agregada a la lista e intentando con la siguiente celda. El proceso se repite hasta que encuentre una ruta o hasta que indique que no hay una solución al laberinto.
 
 ![backtracking](https://user-images.githubusercontent.com/18080793/67628049-fe45a900-f824-11e9-94dd-5526713cbbfb.gif)
+
+
+Para mas detalles observar el directorio del proyecto [Backtracking](https://github.com/yenus210/CEvsEstudiantes/blob/master/path/Backtracking.cpp)
+
 
 ## Pathfinding - A*
 
@@ -30,5 +36,5 @@ Primero se revisa si la celda actual es el destino (la salida) si no lo es, para
 
 ![asatr](https://user-images.githubusercontent.com/18080793/67628048-fbe34f00-f824-11e9-81fb-ab2777ddeb64.gif)
 
-
+Para mas detalles observar el directorio [A*](https://github.com/yenus210/CEvsEstudiantes/blob/master/path/A_star.cpp)
 

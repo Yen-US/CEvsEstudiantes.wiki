@@ -53,7 +53,7 @@ Para realizar la manipulación de los genes se sobrecargó creo un switch que pe
 
 ![cruce](https://user-images.githubusercontent.com/18080793/67628446-03a5f200-f82b-11e9-8b4d-787ad383773c.gif)
 
-Mutación: El método Mutación se encarga de la mutación, que ocurre con una probabilidad relativamente baja. Sí el individuo será mutado, se escoge aleatoria mente un atributo para mutar y dentro de este, se selecciona un gen random para mutar.
+**Mutación:** El método Mutación se encarga de la mutación, que ocurre con una probabilidad relativamente baja. Sí el individuo será mutado, se escoge aleatoria mente un atributo para mutar y dentro de este, se selecciona un gen random para mutar.
 
 ![mutacion](https://user-images.githubusercontent.com/18080793/67628444-01439800-f82b-11e9-8242-a50ac3dbb4e2.gif)
 

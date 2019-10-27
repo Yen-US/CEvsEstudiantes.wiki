@@ -42,13 +42,20 @@ Para mas detalles observar el directorio [A*](https://github.com/yenus210/CEvsEs
 
 El algoritmo genético que se implemento sigue los siguientes pasos:
 
+![i_14 4](https://user-images.githubusercontent.com/18080793/67628450-0bfe2d00-f82b-11e9-8fcb-d6024cbcffc1.gif)
+
 **Generar Poblaciones**: Para representar una población se programó la clase Estudiantes que permite realizar operaciones como crear, obtener los mejores, mutación y cruce. El objeto almacena un array de Estudiantes, pues la población posee un tamaño fijo (10 estudiantes). Como primer paso del algoritmo, se instancia cinco poblaciones de estudiantes respectivamente.
 
- 
+ ![poblacion](https://user-images.githubusercontent.com/18080793/67628448-06084c00-f82b-11e9-871b-41cc8c70f94b.gif)
 
 **Cruce:** Para realizar el cruce se desarrolló la función Cruce esta primero toma los mejores dos Estudiantes para cruzarlos entre sí, de manera que se crucen todos sin repetición, mezclando los genes de ambos padres de forma aleatoria.
 Para realizar la manipulación de los genes se sobrecargó creo un switch que permite crear estos cruces. Este retornará un nuevo Estudiante con la mezcla de la información de ambos padres, cada  nuevo estudiante posee distintos atributos como resistencia, velocidad y vida.
 
-
+![cruce](https://user-images.githubusercontent.com/18080793/67628446-03a5f200-f82b-11e9-8b4d-787ad383773c.gif)
 
 Mutación: El método Mutación se encarga de la mutación, que ocurre con una probabilidad relativamente baja. Sí el individuo será mutado, se escoge aleatoria mente un atributo para mutar y dentro de este, se selecciona un gen random para mutar.
+
+![mutacion](https://user-images.githubusercontent.com/18080793/67628444-01439800-f82b-11e9-8242-a50ac3dbb4e2.gif)
+
+
+Para mas mas detalles observar el directiorio [Genético](https://github.com/yenus210/CEvsEstudiantes/tree/master/genetico)

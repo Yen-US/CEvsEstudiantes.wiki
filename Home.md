@@ -1,4 +1,3 @@
-Bienvenidos a la wiki de CEvsEstudiantes!
 
 
 **Equipo:** 
